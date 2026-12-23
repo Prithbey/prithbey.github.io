@@ -138,7 +138,7 @@ a.chip:hover{border-color:var(--accent-2);color:#fff}
 .mp-grid figcaption{background:#0f1e33;color:rgba(233,237,243,.8);font-size:14px;padding:12px 16px}
 .mp-grid figcaption b{display:block;color:#fff}
 .mp-note{text-align:center;font-size:13px;color:rgba(233,237,243,.5);margin-top:14px}
-.decks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;margin-top:46px;align-items:start}
+.decks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;max-width:900px;margin-left:auto;margin-right:auto;margin-top:46px;align-items:start}
 .deck{background:none;border:0;padding:0;text-align:left;color:inherit;cursor:pointer;font:inherit;display:flex;flex-direction:column;justify-content:flex-start;align-self:start}
 .stack{position:relative;aspect-ratio:16/9;margin:18px 18px 44px}
 .stack img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:10px;box-shadow:0 14px 34px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.12);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
@@ -316,9 +316,9 @@ footer{background:#09121e;color:rgba(255,255,255,.45);font-size:13px;padding:26p
       </div>
     </div>
     <div class="stats reveal">
-      <div class="stat"><b data-count="484" id="citeCount">484</b><span>Google Scholar citations<small id="citeAsOf" style="display:block;font-size:11.5px;opacity:.75"></small></span></div>
+      <div class="stat"><b data-count="488" id="citeCount">488</b><span>Google Scholar citations<small id="citeAsOf" style="display:block;font-size:11.5px;opacity:.75"></small></span></div>
       <div class="stat"><b data-count="10">10</b><span>Years of university teaching</span></div>
-      <div class="stat"><b data-count="11">11</b><span>Peer-reviewed journal articles</span></div>
+      <div class="stat"><b data-count="12">12</b><span>Peer-reviewed journal articles</span></div>
       <div class="stat"><b data-count="8">8</b><span>Conference papers</span></div>
       <div class="stat"><b data-count="24">24</b><span>Student theses &amp; design projects supervised</span></div>
     </div>
@@ -338,7 +338,7 @@ footer{background:#09121e;color:rgba(255,255,255,.45);font-size:13px;padding:26p
         <div class="num">01 &middot; SPATIAL METAMODELING</div>
         <h3>Digital roughness mapping</h3>
         <p>Using a full factorial CNC turning experiment (27 cutting conditions), I model roughness in the non-Gaussian skewness&ndash;kurtosis descriptor domain. Roughness is rarely Gaussian: R<sub>a</sub> alone hides whether a surface is dominated by valleys or peaks (skewness, R<sub>sk</sub>) and how sharp they are (kurtosis, R<sub>ku</sub>). Point-pattern analysis, semivariograms, and ordinary and universal kriging turn conventional stylus measurements into continuous digital roughness maps over this non-Gaussian descriptor space.</p>
-        <div class="pubs"><a class="chip" href="https://doi.org/10.1038/s41598-026-52777-0" target="_blank" rel="noopener">Scientific Reports, 2026</a><span class="chip">IJAMT, revision under review</span><span class="chip">IISE 2025</span></div>
+        <div class="pubs"><a class="chip" href="https://doi.org/10.1038/s41598-026-52777-0" target="_blank" rel="noopener">Scientific Reports, 2026</a><span class="chip">IJAMT, 2026 (accepted)</span><span class="chip">IISE 2025</span></div>
         <div class="quote">Reviewers described the work as &ldquo;statistically rigorous&rdquo; and &ldquo;technically ambitious.&rdquo;</div>
       </div>
       <div class="viz">
@@ -417,7 +417,7 @@ footer{background:#09121e;color:rgba(255,255,255,.45);font-size:13px;padding:26p
     <div class="reveal" style="margin-top:100px">
       <div class="sec-label">Selected work</div>
       <h2 style="font-size:32px">Dissertation presentation</h2>
-      <p class="sec-intro">My dissertation comprises five chapters, each written as a journal or conference paper. The three already published are shown here; click a deck to page through its slides from my defense.</p>
+      <p class="sec-intro">My dissertation comprises five chapters, each written as a journal or conference paper. The four published or accepted are shown here; click a deck to page through its slides from my defense.</p>
     </div>
     <div class="decks" id="decks"></div>
 
@@ -435,9 +435,9 @@ footer{background:#09121e;color:rgba(255,255,255,.45);font-size:13px;padding:26p
   <div class="wrap">
     <div class="sec-label reveal">Publications</div>
     <h2 class="reveal">Selected and complete publications</h2>
-    <p class="sec-intro reveal"><span id="citeInline">484</span> citations on <a href="https://scholar.google.com/citations?user=ehEWbc4AAAAJ" target="_blank" rel="noopener">Google Scholar</a> &middot; ORCID <a href="https://orcid.org/0000-0002-1254-3091" target="_blank" rel="noopener">0000-0002-1254-3091</a></p>
+    <p class="sec-intro reveal"><span id="citeInline">488</span> citations on <a href="https://scholar.google.com/citations?user=ehEWbc4AAAAJ" target="_blank" rel="noopener">Google Scholar</a> &middot; ORCID <a href="https://orcid.org/0000-0002-1254-3091" target="_blank" rel="noopener">0000-0002-1254-3091</a></p>
     <div class="filters reveal">
-      <button class="on" data-f="all">All</button><button data-f="journal">Journal articles</button><button data-f="review">Under review / in preparation</button><button data-f="conf">Conference papers</button>
+      <button class="on" data-f="all">All</button><button data-f="journal">Journal articles</button><button data-f="review">In preparation</button><button data-f="conf">Conference papers</button>
     </div>
     <ol class="pub-list" id="pubs"></ol>
   </div>
@@ -660,6 +660,7 @@ const ME='Dey, P.R.';
 const pubs=[
  {y:2026,c:'journal',a:'Dey, P.R., Enke, D.',t:'Data-driven spatial metamodeling for non-Gaussian digital roughness mapping in precision machining',v:'Scientific Reports',d:'10.1038/s41598-026-52777-0',dis:1},
  {y:2026,c:'journal',a:'Dey, P.R., Enke, D.',t:'Bayesian Markov chain Monte Carlo framework for uncertainty quantification and propagation in non-Gaussian digital roughness mapping',v:'Knowledge-Based Systems, 116960',dis:3},
+ {y:2026,c:'journal',a:'Dey, P.R., Enke, D.',t:'Probabilistic spatial roughness metamodeling for digital roughness mapping in the non-Gaussian descriptor space',v:'The International Journal of Advanced Manufacturing Technology',tag:'Accepted',dis:2},
  {y:2025,c:'journal',a:'Hossain, M.S., Khandocar, M.P., Riti, F.A., Ali, M.Y., Dey, P.R., et al.',t:'A comprehensive machine learning for high-throughput tuberculosis sequence analysis, functional annotation, and visualization',v:'Scientific Reports, 15(1)'},
  {y:2025,c:'journal',a:'Hossain, M.S., Ali, M.M., Dey, P.R., et al.',t:'Identification of natural terpenoid compounds as potential inhibitors of nucleoprotein of influenza A virus using in silico approach',v:'Medicinal Chemistry, 21(10), 1127–1140'},
  {y:2024,c:'journal',a:'Hossain, M.S., Rahman, M.A., Dey, P.R., et al.',t:'Natural isatin derivatives against black fungus: In silico studies',v:'Current Microbiology, 81(5)'},
@@ -669,7 +670,6 @@ const pubs=[
  {y:2017,c:'journal',a:'Zaman, K., Dey, P.R.',t:'Likelihood-based representation of epistemic uncertainty and its application in robustness-based design optimization',v:'Structural and Multidisciplinary Optimization, 56(4), 767–780'},
  {y:2017,c:'journal',a:'Mia, M., Razi, M.H., Ahmad, I., Mostafa, R., Rahman, S.M., Ahmed, D.H., Dey, P.R., Dhar, N.R.',t:'Effect of time-controlled MQL pulsing on surface roughness in hard turning by statistical analysis and artificial neural network',v:'The International Journal of Advanced Manufacturing Technology, 91(9), 3211–3223'},
  {y:2015,c:'journal',a:'Dey, P.R., Zaman, K.',t:'An efficient approach for robustness-based design optimization under interval uncertainty',v:'International Journal of Advancements in Mechanical and Aeronautical Engineering, 2(2), 190–194'},
- {y:'—',c:'review',a:'Dey, P.R., Enke, D.',t:'Probabilistic spatial roughness metamodeling for digital roughness mapping in the non-Gaussian descriptor space',v:'The International Journal of Advanced Manufacturing Technology',tag:'Revision under review',dis:2},
  {y:'—',c:'review',a:'Dey, P.R., Enke, D.',t:'An agentic AI-based decision-support system for digital roughness mapping in precision machining',v:'Engineering Applications of Artificial Intelligence',tag:'In preparation',dis:5},
  {y:2025,c:'conf',a:'Dey, P.R., Enke, D.',t:'The prospect of geospatial analysis in the prediction of surface quality in machining',v:'IISE Annual Conference & Expo, Atlanta, GA'},
  {y:2025,c:'conf',a:'Dey, P.R., Enke, D.',t:'Linear mixed model for surface roughness prediction in hard turning operation',v:'IISE Annual Conference & Expo, Atlanta, GA'},
@@ -693,6 +693,7 @@ $$('video[data-autoplay]').forEach(v=>{vio.observe(v);});
 /* ---------- selected work: slide decks ---------- */
 const DECKS=[
  {id:'p1',n:9,pn:'PAPER 1',t:'Data-driven spatial metamodeling for non-Gaussian digital roughness mapping in precision machining',v:'Scientific Reports, 2026'},
+ {id:'p2',n:12,pn:'PAPER 2',t:'Probabilistic spatial roughness metamodeling for digital roughness mapping in the non-Gaussian descriptor space',v:'Int. J. Advanced Manufacturing Technology, 2026 (accepted)'},
  {id:'p3',n:8,pn:'PAPER 3',t:'Bayesian MCMC framework for uncertainty quantification and propagation in non-Gaussian digital roughness mapping',v:'Knowledge-Based Systems, 2026'},
  {id:'p4',n:6,pn:'PAPER 4',t:'Intelligent turning cyber-physical systems modeling using SysML',v:'IEEE IECON, 2024'}];
 const src=(d,i)=>`assets/slides/${d.id}-${String(i+1).padStart(2,'0')}.jpg`;
